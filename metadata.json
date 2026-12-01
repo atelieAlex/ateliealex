@@ -1,0 +1,6 @@
+{
+  "name": "Ateliê Alex",
+  "description": "Galeria e loja online de pinturas a óleo autorais e caixas artesanais em decoupage por Ateliê Alex.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
